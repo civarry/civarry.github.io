@@ -643,6 +643,37 @@ const FS = {
       'via Apple Intelligence + Ollama. Nothing leaves your machine',
       'unless you opt in. 15+ releases shipped.'
     ],
+    'cobalt.md': [
+      '# Cobalt',
+      'Your Mac\'s iMessage and SMS conversations on Android over Tailscale.',
+      'Native Swift menu-bar bridge + Kotlin/Compose Android app.',
+      'Zero cloud relays, zero Firebase, two-step QR pairing, no SIP changes.'
+    ],
+    'proofr.md': [
+      '# Proofr',
+      'Private Chrome extension for proofreading, rewriting, and translation.',
+      'Runs on-device via Gemini Nano with inline diffs and no account.'
+    ],
+    'wickey.md': [
+      '# Wickey',
+      'Local encrypted vault + proxy for LLM API keys.',
+      'Hands AI agents short-lived, token-limited sk-wick keys instead of real secrets.'
+    ],
+    'redact-distill.md': [
+      '# redact-distill',
+      'Small on-device model that strips names, places, and identifying details',
+      'from anonymous workplace feedback while preserving original tone.'
+    ],
+    'tw-bus.md': [
+      '# TW Bus',
+      'English-first Taipei and New Taipei bus routes + live dot-matrix arrival boards.',
+      'Live at https://tw-bus.vercel.app'
+    ],
+    'metrowatch.md': [
+      '# MetroWatch',
+      'Underground-ready step-by-step metro directions for Taipei and Kaohsiung.',
+      'Live at https://taipei-mrt-alert.vercel.app'
+    ],
     'motioncast.md': [
       '# MotionCast',
       'Phone → real-time motion source for any computer.',

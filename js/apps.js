@@ -26,22 +26,72 @@ const APPS = [
     repo: 'lasso-app'
   },
   {
+    name: 'Cobalt',
+    icon: 'icons/cobalt.png',
+    tag: 'macos + android',
+    description: 'Your Mac\'s iMessage and SMS conversations on Android, privately over Tailscale. Standalone Swift menu bar bridge with bundled Android APK, two-step QR pairing, zero cloud relays, and no SIP changes.',
+    url: 'https://civarry.github.io/cobalt/',
+    cta: 'Website & Download',
+    tech: ['Swift', 'Kotlin', 'Jetpack Compose', 'Tailscale'],
+    repo: 'cobalt'
+  },
+  {
     name: 'Proofr',
     icon: 'icons/proofr.png',
     tag: 'chrome extension',
-    description: 'Private AI proofreading and rewriting from the browser’s right-click menu. Fixes grammar, rewrites tone across nine styles, and translates. On-device by default, no account required.',
+    description: 'Private AI proofreading and rewriting from the browser\'s right-click menu. Fixes grammar, rewrites tone across nine styles, and translates. On-device by default, no account required.',
     url: 'https://chromewebstore.google.com/detail/proofr-%E2%80%93-private-ai-proof/dfhooimjbdefdbabhppgloclhkjolhfg',
     cta: 'Chrome Web Store',
-    tech: ['Chrome Extension', 'On-device AI']
+    tech: ['Chrome Extension', 'Gemini Nano', 'On-device AI'],
+    repo: 'proofr'
+  },
+  {
+    name: 'Wickey',
+    icon: 'icons/wickey.png',
+    tag: 'cli + local vault',
+    description: 'Local encrypted vault and localhost proxy for LLM API keys. Your apps, scripts, and AI agents receive short-lived, rate- and token-limited sk-wick keys so real provider keys never touch .env files or agent logs.',
+    url: 'https://github.com/civarry/wickey',
+    cta: 'GitHub',
+    tech: ['TypeScript', 'Node.js', 'Encrypted Vault'],
+    repo: 'wickey'
   },
   {
     name: 'TW Bus',
     icon: 'icons/tw-bus.png',
     tag: 'web app',
-    description: 'Real-time bus trip planning in Taiwan: live location paired with route lookup by bus number, sorting by fewest stops or soonest ETA, and an AI copilot that answers questions about your results.',
+    description: 'English-first Taipei and New Taipei bus directions styled after the amber dot-matrix boards at Taipei stops. Accepts places, pasted Google Maps links, stop names, and route numbers with live arrival times.',
     url: 'https://tw-bus.vercel.app/',
     cta: 'Open App',
-    tech: ['Next.js', 'AI']
+    tech: ['JavaScript', 'TDX API', 'Vercel']
+  },
+  {
+    name: 'MetroWatch',
+    icon: 'icons/metrowatch.png',
+    tag: 'pwa',
+    description: 'Step-by-step metro directions for Taipei and Kaohsiung built for riding underground without GPS. Shows exact platform direction signs, transfer stops, short-turn warnings, and station exits.',
+    url: 'https://taipei-mrt-alert.vercel.app/',
+    cta: 'Open App',
+    tech: ['PWA', 'TypeScript', 'Offline-ready']
+  },
+  {
+    name: 'Android File Transfer',
+    icon: 'icons/android-transfer.png',
+    tag: 'macos app',
+    description: 'Desktop file manager for Android devices on macOS over ADB. Browse folders, transfer files and directories directly without cloud uploads, and install APKs.',
+    url: 'https://github.com/civarry/Android-File-Transfer-Mac',
+    cta: 'GitHub',
+    tech: ['Python', 'PyQt6', 'ADB'],
+    repo: 'Android-File-Transfer-Mac'
+  },
+  {
+    name: 'redact-distill',
+    icon: 'icons/redact-distill.png',
+    tag: 'on-device ai',
+    description: 'Small on-device AI model and privacy gateway API that removes names, places, and identifying details from anonymous workplace feedback while keeping the original message and tone intact.',
+    url: 'https://github.com/civarry/redact-distill',
+    cta: 'GitHub',
+    tech: ['Python', 'On-device ML', 'Privacy'],
+    repo: 'redact-distill'
   },
   {
     name: 'Remit Compare',
