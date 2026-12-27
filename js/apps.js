@@ -46,6 +46,16 @@ const APPS = [
     repo: 'proofr'
   },
   {
+    name: 'Swoop',
+    icon: 'icons/swoop.png',
+    tag: 'macos app',
+    description: 'Native macOS app for moving photos, videos, and files between Android and Mac over Camera QR Wi-Fi Drop or USB. Bundles ADB with real photo thumbnails, Spacebar preview, and One Phone or Group sharing.',
+    url: 'https://github.com/civarry/Android-File-Transfer-Mac',
+    cta: 'GitHub',
+    tech: ['Swift', 'SwiftUI', 'Wi-Fi QR', 'ADB'],
+    repo: 'Android-File-Transfer-Mac'
+  },
+  {
     name: 'Wickey',
     icon: 'icons/wickey.png',
     tag: 'cli + local vault',
@@ -72,16 +82,6 @@ const APPS = [
     url: 'https://taipei-mrt-alert.vercel.app/',
     cta: 'Open App',
     tech: ['PWA', 'TypeScript', 'Offline-ready']
-  },
-  {
-    name: 'Android File Transfer',
-    icon: 'icons/android-transfer.png',
-    tag: 'macos app',
-    description: 'Desktop file manager for Android devices on macOS over ADB. Browse folders, transfer files and directories directly without cloud uploads, and install APKs.',
-    url: 'https://github.com/civarry/Android-File-Transfer-Mac',
-    cta: 'GitHub',
-    tech: ['Python', 'PyQt6', 'ADB'],
-    repo: 'Android-File-Transfer-Mac'
   },
   {
     name: 'redact-distill',

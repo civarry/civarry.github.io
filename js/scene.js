@@ -331,7 +331,7 @@ import * as THREE from './vendor/three.module.min.js';
       el.textContent = r.isNew ? r.name :
                        r.name === 'civarry.github.io' ? 'this site' :
                        r.name === 'psx' ? 'payroll' :
-                       r.name === 'Android-File-Transfer-Mac' ? 'android-xfer' :
+                       r.name === 'Android-File-Transfer-Mac' ? 'swoop' :
                        r.name.replace('-app', '');
       labelBox.appendChild(el);
       labelEls.push({ el, i });

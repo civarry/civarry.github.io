@@ -680,10 +680,10 @@ const FS = {
       'Local HTTPS + WebSocket, quaternion-based (no gimbal lock),',
       'two-way haptics, installable PWA. Zero frontend frameworks.'
     ],
-    'android-file-xfer.md': [
-      '# Android File Transfer',
-      'macOS file manager over ADB. Built with PyQt6.',
-      'Because the official Android File Transfer app is... inadequate.'
+    'swoop.md': [
+      '# Swoop',
+      'Native SwiftUI macOS app for Android over Camera QR Wi-Fi Drop or USB.',
+      'Bundled ADB, real photo thumbnails, One Phone or Group sharing, zero cloud.'
     ],
     'payroll-docs.md': [
       '# Payroll Document System',
